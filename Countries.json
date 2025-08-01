@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "currency": "Taka"
+  },
+  {
+    "name": "Japan",
+    "capital": "Tokyo",
+    "currency": "Yen"
+  },
+  {
+    "name": "Germany",
+    "capital": "Berlin",
+    "currency": "Euro"
+  }
+]
